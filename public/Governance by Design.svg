@@ -1,0 +1,31 @@
+<svg width="1194" height="486" viewBox="0 0 1194 486" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3443_3802)">
+<rect width="1194" height="486" fill="white"/>
+<g opacity="0.35" filter="url(#filter0_f_3443_3802)">
+<rect x="-214.047" y="-140.58" width="1538.22" height="694.998" fill="#FFF8F2"/>
+</g>
+<g opacity="0.25" filter="url(#filter1_f_3443_3802)">
+<rect x="200.512" y="652.58" width="1245.58" height="615.33" transform="rotate(-45 200.512 652.58)" fill="url(#paint0_linear_3443_3802)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_3443_3802" x="-368.851" y="-295.38" width="1847.83" height="1004.61" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="77.4" result="effect1_foregroundBlur_3443_3802"/>
+</filter>
+<filter id="filter1_f_3443_3802" x="45.7117" y="-382.978" width="1625.46" height="1625.46" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="77.4" result="effect1_foregroundBlur_3443_3802"/>
+</filter>
+<linearGradient id="paint0_linear_3443_3802" x1="715.791" y1="257.855" x2="218.967" y2="810.816" gradientUnits="userSpaceOnUse">
+<stop offset="0.00961538" stop-color="#FFF2DC"/>
+<stop offset="0.5" stop-color="#FFB844"/>
+<stop offset="1" stop-color="#FF7939"/>
+</linearGradient>
+<clipPath id="clip0_3443_3802">
+<rect width="1194" height="486" fill="white"/>
+</clipPath>
+</defs>
+</svg>
